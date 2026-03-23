@@ -1,0 +1,16 @@
+# Outputs generados por los scrapers
+banners_carrefour/
+vea_ofertas_*.csv
+vea_ofertas_*.json
+carrefour_promos_metadata.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Playwright
+playwright-report/
+test-results/
